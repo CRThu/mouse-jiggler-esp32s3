@@ -1,6 +1,6 @@
-# ESP32-S3 SuperMini USB HID Mouse Jiggler
+# mouse-jiggler-esp32s3
 
-基于 **ESP-IDF** 与 **TinyUSB** 实现的纯 USB HID 防休眠鼠标固件（移植自 STM32F103C8T6 方案）。设备仅枚举为标准 Boot Mouse HID 设备，不暴露 CDC 虚拟串口，并针对 ESP32-S3 SuperMini 板载 WS2812 RGB 与功耗进行了适配优化。
+基于 **ESP-IDF** 与 **TinyUSB** 实现的 ESP32-S3 SuperMini 纯 USB HID 防休眠鼠标固件。设备仅枚举为标准 Boot Mouse HID 设备，不暴露 CDC 虚拟串口，并针对板载 WS2812 RGB 状态指示与低功耗运行进行了优化。
 
 ## 核心特性
 
@@ -21,7 +21,6 @@
 ├── CMakeLists.txt
 ├── README.md
 ├── sdkconfig.defaults          # 目标芯片、80MHz、1000Hz Tick、纯 HID 与 VID/PID 配置
-├── esp32s3_hid_porting_plan.md # 移植设计契约与协议说明
 └── main/
     ├── CMakeLists.txt
     ├── idf_component.yml       # espressif/led_strip & espressif/esp_tinyusb
@@ -36,7 +35,7 @@
 
 ## 编译与烧录
 
-1. 激活 ESP-IDF PowerShell / 终端环境后，直接编译并烧录：
+1. 激活 ESP-IDF 终端环境后，直接编译并烧录：
 
 ```powershell
 idf.py build
