@@ -33,7 +33,17 @@
 - **硬件**：ESP32-S3 SuperMini（通过原生 USB OTG `GPIO19/GPIO20` 直连电脑，板载 WS2812 位于 `GPIO48`）
 - **SDK**：ESP-IDF `v6.0.1`（或 `>= 5.0`）
 
-## 编译与烧录
+## 快速烧录（推荐：直接下载 Release 固件）
+
+无需安装 ESP-IDF 编译环境，前往 [Releases](https://github.com/CRThu/mouse-jiggler-esp32s3/releases) 下载 `mouse_jiggler_esp32s3_v0.1.0_merged.bin`，按住 **`BOOT`** 再点按 **`RESET`** 进入下载模式后执行：
+
+```powershell
+esptool --chip esp32s3 -p COM18 -b 460800 write-flash 0x0 mouse_jiggler_esp32s3_v0.1.0_merged.bin
+```
+
+> 烧录完成后点按一次 **`RESET`** 键即可启动。
+
+## 从源码编译与烧录
 
 1. 激活 ESP-IDF 终端环境后，直接编译并烧录：
 
