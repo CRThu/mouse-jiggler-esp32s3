@@ -1,0 +1,25 @@
+# ESP-IDF 构建与配置产物
+build/
+sdkconfig
+sdkconfig.old
+sdkconfig.json
+
+# IDF Component Manager 托管组件与锁文件
+managed_components/
+dependencies.lock
+
+# C/C++ 语言服务与编译器缓存
+.cache/
+compile_commands.json
+
+# IDE 与编辑器临时文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 操作系统产物
+.DS_Store
+Thumbs.db
+desktop.ini
